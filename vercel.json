@@ -1,0 +1,171 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "name": "oswimsport-academy",
+  "version": 2,
+  "public": true,
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "installCommand": "npm install",
+  "devCommand": "npm run dev",
+  "regions": ["cdg1"],
+  "rewrites": [
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/whatsapp",
+      "destination": "https://wa.me/2348120100634?text=Hello%20Oswimsport%20Academy!%20I'd%20like%20to%20book%20swimming%20lessons.",
+      "statusCode": 302
+    },
+    {
+      "source": "/call",
+      "destination": "tel:+2348120100634",
+      "statusCode": 302
+    },
+    {
+      "source": "/book",
+      "destination": "/schedule",
+      "statusCode": 302
+    },
+    {
+      "source": "/booking",
+      "destination": "/schedule",
+      "statusCode": 302
+    },
+    {
+      "source": "/instagram",
+      "destination": "https://www.instagram.com/oswimsportacademy/",
+      "statusCode": 302
+    },
+    {
+      "source": "/ig",
+      "destination": "https://www.instagram.com/oswimsportacademy/",
+      "statusCode": 302
+    },
+    {
+      "source": "/facebook",
+      "destination": "https://www.facebook.com/oswimsportacademy/",
+      "statusCode": 302
+    },
+    {
+      "source": "/fb",
+      "destination": "https://www.facebook.com/oswimsportacademy/",
+      "statusCode": 302
+    },
+    {
+      "source": "/tripadvisor",
+      "destination": "https://www.tripadvisor.com/Attraction_Review-g2492082-d26583941-Reviews-Oswimsport_Academy-Lekki_Lagos_State.html",
+      "statusCode": 302
+    },
+    {
+      "source": "/directions",
+      "destination": "https://www.google.com/maps/dir//Pelican+International+Hotel,+Chevron+Drive,+Lekki,+Lagos",
+      "statusCode": 302
+    },
+    {
+      "source": "/map",
+      "destination": "https://www.google.com/maps/place/Pelican+International+Hotel",
+      "statusCode": 302
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*).js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*).css",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/manifest.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/xml"
+        }
+      ]
+    },
+    {
+      "source": "/robots.txt",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    }
+  ],
+  "trailingSlash": false,
+  "cleanUrls": true
+}

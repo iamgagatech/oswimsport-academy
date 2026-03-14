@@ -1,0 +1,66 @@
+import { AcademyInfo } from '../types';
+
+export const academyInfo: AcademyInfo = {
+  name: 'Oswimsport Academy',
+  tagline: 'Dive Into Confidence',
+  secondaryTagline: 'Professional Swimming Lessons for All Ages & Levels',
+  address: {
+    street: 'Chevyview Estate, Chevron Drive',
+    locality: 'Lekki Peninsula II',
+    city: 'Lekki',
+    state: 'Lagos',
+    postalCode: '106104',
+    country: 'Nigeria',
+    full: 'Chevyview Estate, Chevron Dr, Lekki Peninsula II, Lekki 106104, Lagos, Nigeria',
+  },
+  locatedIn: 'Pelican International Hotel',
+  areasServed: ['Lekki', 'Chevron', 'Ajah', 'Sangotedo', 'Ikoyi', 'Badore'],
+  phone: '0812 010 0634',
+  whatsapp: '+234 812 010 0634',
+  whatsappLink: 'https://wa.me/2348120100634?text=Hello%20Oswimsport%20Academy!%20I%27d%20like%20to%20book%20swimming%20lessons.',
+  email: 'info@oswimsportacademy.com',
+  hours: {
+    weekday: 'Monday – Saturday: 8:00 AM – 7:00 PM',
+    sunday: 'Sunday: 1:00 PM – 6:00 PM',
+  },
+  coordinates: {
+    lat: 6.4316,
+    lng: 3.5342,
+  },
+  rating: {
+    value: 4.9,
+    count: 64,
+  },
+  social: {
+    instagram: 'https://www.instagram.com/oswimsportacademy/?hl=en',
+    facebook: 'https://www.facebook.com/oswimsportacademy/photos/',
+    tripadvisor: 'https://www.tripadvisor.com/Attraction_Review-g2492082-d26583941-Reviews-Oswimsport_Academy-Lekki_Lagos_State.html',
+  },
+  headCoach: {
+    name: 'Olumide Friday Idowu',
+    title: 'Head Swimming Coach & Founder',
+    experience: '15+ years',
+  },
+  services: [
+    'Swimming Lessons (Beginner to Advanced)',
+    'Private 1-on-1 Sessions',
+    'Group Swimming Classes',
+    'Kids Swim Training & Early Water Confidence',
+    'Stroke Correction & Technique Refinement',
+    'Water Safety Training',
+    'Fitness Swimming',
+    'Aquagym (water aerobics/fitness)',
+    'Private Home Classes',
+    'Swimming Instructor Services',
+    'Swim Accessories (sales)',
+    'Pool Maintenance Services',
+  ],
+  policies: [
+    'Appointment required for all lessons',
+    'Arrive 10 minutes before scheduled session',
+    '24-hour cancellation notice required',
+    'Swimwear and towel required',
+    'Parents may observe lessons',
+  ],
+  payment: ['Cash', 'Bank Transfer', 'Credit Card', 'Debit Card'],
+};

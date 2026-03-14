@@ -1,0 +1,21 @@
+{
+  "name": "Oswimsport Academy",
+  "short_name": "Oswimsport",
+  "description": "Professional Swimming Lessons in Lekki, Lagos — Kids, Adults & All Levels",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0C4A6E",
+  "icons": [
+    {
+      "src": "/images/logo/oswimsport-favicon.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/logo/oswimsport-logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

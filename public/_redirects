@@ -1,0 +1,76 @@
+# ===========================
+# Netlify Redirects Configuration
+# Oswimsport Academy
+# ===========================
+
+# SPA (Single Page Application) Fallback
+# All routes should serve index.html for client-side routing
+/*    /index.html   200
+
+# ===========================
+# Optional: Custom Redirects
+# ===========================
+
+# Redirect old URLs to new ones (if migrating from old site)
+# /old-page    /new-page    301
+
+# Redirect www to non-www (or vice versa)
+# https://www.oswimsportacademy.com/*  https://oswimsportacademy.com/:splat  301!
+# https://oswimsportacademy.com/*  https://www.oswimsportacademy.com/:splat  301!
+
+# ===========================
+# Short URLs for Marketing
+# ===========================
+
+# WhatsApp direct link
+/whatsapp    https://wa.me/2348120100634?text=Hello%20Oswimsport%20Academy!%20I'd%20like%20to%20book%20swimming%20lessons.    302
+
+# Call link
+/call    tel:+2348120100634    302
+
+# Direct to booking
+/book    /schedule    302
+/booking    /schedule    302
+
+# Social media shortcuts
+/instagram    https://www.instagram.com/oswimsportacademy/    302
+/ig    https://www.instagram.com/oswimsportacademy/    302
+/facebook    https://www.facebook.com/oswimsportacademy/    302
+/fb    https://www.facebook.com/oswimsportacademy/    302
+/tripadvisor    https://www.tripadvisor.com/Attraction_Review-g2492082-d26583941-Reviews-Oswimsport_Academy-Lekki_Lagos_State.html    302
+
+# Google Maps directions
+/directions    https://www.google.com/maps/dir//Pelican+International+Hotel,+Chevron+Drive,+Lekki,+Lagos    302
+/map    https://www.google.com/maps/place/Pelican+International+Hotel    302
+
+# ===========================
+# API Proxies (if needed)
+# ===========================
+
+# Proxy API calls (example - uncomment if using external API)
+# /api/*    https://api.example.com/:splat    200
+
+# ===========================
+# Security Headers (via _headers file is preferred)
+# ===========================
+
+# Note: For security headers, create a _headers file instead
+# See: https://docs.netlify.com/routing/headers/
+
+# ===========================
+# Notes
+# ===========================
+#
+# Redirect syntax: from    to    status
+#
+# Status codes:
+# - 200: Rewrite (URL stays same, content from target)
+# - 301: Permanent redirect (SEO-friendly)
+# - 302: Temporary redirect
+# - 404: Not found
+#
+# The ! suffix forces the redirect even for existing files
+# The :splat placeholder captures the rest of the path
+#
+# Documentation: https://docs.netlify.com/routing/redirects/
+#
